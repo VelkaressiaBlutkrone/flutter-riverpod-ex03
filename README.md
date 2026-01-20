@@ -1,16 +1,38 @@
-# flutter_product_mng_ex01
+# Flutter Product Management Example
 
-A new Flutter project.
+## 프로젝트 제목
 
-## Getting Started
+Flutter Product Management Example (flutter_product_mng_ex01)
 
-This project is a starting point for a Flutter application.
+## 프로젝트 설명
 
-A few resources to get you started if this is your first Flutter project:
+<!-- 추후 추가 -->
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 프로젝트 구조
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<!-- 추후 추가 -->
+
+## 아키텍처
+
+<!-- 추후 추가 -->
+
+## 기술 스택
+
+- **Flutter**: UI 프레임워크
+- **Riverpod**: 상태 관리
+  - Riverpod Annotation
+  - Riverpod Generator
+  - Riverpod Lint
+- **Build Runner**: 코드 생성 도구
+- **Logger**: 로깅
+- **Intl**: 국제화
+
+> **Riverpod 관련 상세 설명**: [RIVERPOD.md](./RIVERPOD.md) 참고
+
+## 설치 방법
+
+<!-- 추후 추가 -->
+
+## 실행 방법
+
+<!-- 추후 추가 -->
